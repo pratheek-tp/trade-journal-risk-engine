@@ -1,0 +1,22 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/TradeJournal.Api/">
+    <Project Path="src/TradeJournal.Api/TradeJounal.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/TradeJournal.Application/">
+    <Project Path="src/TradeJournal.Application/TradeJounal.Application.csproj" />
+  </Folder>
+  <Folder Name="/src/TradeJournal.Domain/">
+    <Project Path="src/TradeJournal.Domain/TradeJounal.Domain.csproj" />
+  </Folder>
+  <Folder Name="/src/TradeJournal.Infrastructure/">
+    <Project Path="src/TradeJournal.Infrastructure/TradeJounal.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+  <Folder Name="/tests/TradeJournal.Application.Test/">
+    <Project Path="tests/TradeJournal.Application.Test/TradeJournal.Application.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/TradeJournal.Domain.Test/">
+    <Project Path="tests/TradeJournal.Domain.Test/TradeJournal.Domain.Tests.csproj" />
+  </Folder>
+</Solution>
