@@ -1,7 +1,10 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
   <Folder Name="/src/" />
   <Folder Name="/src/TradeJournal.Api/">
-    <Project Path="src/TradeJournal.Api/TradeJounal.Api.csproj" />
+    <Project Path="src/TradeJournal.Api/TradeJournal.Api.csproj" />
   </Folder>
   <Folder Name="/src/TradeJournal.Application/">
     <Project Path="src/TradeJournal.Application/TradeJounal.Application.csproj" />
